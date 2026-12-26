@@ -38,12 +38,20 @@ header{flex-wrap:wrap;gap:14px}nav{column-gap:18px;row-gap:8px}a:focus-visible{o
 </aside>
 <article id="de">
 <h2>Datenschutz bei PawScene</h2>
-<time datetime="2026-12-22">Stand 22. Dezember 2026</time>
+<time datetime="2026-12-26">Stand 26. Dezember 2026</time>
 <p>PawScene erstellt kurze Tierfilme aus Fotos und Text. Verwende nur Bilder, für die du die nötigen Rechte hast. Halte Personen und private Informationen aus Fotos und Dialogen heraus.</p>
 <h3>Dein Studio</h3>
 <p>Firebase Authentication von Google richtet für diese Installation einen anonymen Zugang mit einer zufälligen Studio-ID ein. Mit ihr ordnen wir dir Profile, Entwürfe, Filme, Freischaltungen, Aufträge und Credits zu. Die Anmeldung funktioniert ohne Namen oder E-Mail-Adresse. Bei einer Neuinstallation kannst du den Zugang und damit den Zugriff auf dein Guthaben verlieren. Die Deinstallation allein löscht keine Cloud-Daten.</p>
 <p><strong>Gastzugang für eingeladene Tester.</strong> Wenn du einen privaten Einladungscode eingibst, prüft unser Server den Code und speichert einen daraus abgeleiteten Prüfwert und den Freischaltungsstatus zur Studio-ID. Wir erfassen Testguthaben, Buchungen und die tägliche Nutzung, um Testlimits durchzusetzen. Der Gastzugang ist an die Installation gebunden, nicht übertragbar und kann deaktiviert werden. Käufe sind im Gastmodus gesperrt.</p>
 <p>Bei der Auswahl eines Fotos oder der Aufnahme mit der Kamera verarbeitet die App das gewählte Bild. Beim Speichern laden wir ein aufbereitetes Foto sowie den Tiernamen, die Eigenschaften und die gewählte Stimme hoch. In Cloud Firestore und Cloud Storage for Firebase speichern wir auch Texte, Rollen, Dialoge, Stil, Modellwahl, Auftragsstatus, Zeitpunkte, Kosten, Vorschaubilder, Ton und Videos. Die zugehörigen Firebase Functions, die Datenbank und der Medienspeicher liegen in Frankfurt. Anmeldedienste und weitere Verarbeitung können außerhalb der EU stattfinden.</p>
+<h3>Automatische Inhaltsprüfung</h3>
+<p>Um Missbrauch zu verhindern, prüft PawScene Inhalte automatisch auf unseren Servern. Für diese Prüfungen geben wir keine Daten an weitere Anbieter weiter.</p>
+<ul>
+<li><strong>Fotos.</strong> Verwende ein Foto, auf dem ein Hund, eine Katze, ein Pferd oder ein Vogel deutlich zu erkennen ist. Es dürfen keine Menschen zu sehen sein. Wir prüfen neue Fotos beim Speichern und die ausgewählten Fotos erneut vor der Filmerstellung. Dabei prüfen wir das Motiv und achten auf sexuelle Inhalte. Das System erkennt, ob Personen im Bild sein könnten, ohne sie zu identifizieren.</li>
+<li><strong>Texte.</strong> Beim Speichern eines Profils prüfen wir Tiernamen und Eigenschaften. Vor der Filmerstellung prüfen wir diese Angaben erneut und beziehen Titel, Regieanweisungen, Dialog und Zusammenfassung ein. Die Filter suchen unter anderem nach Hinweisen auf sexuelle Inhalte, Gewalt, Belästigung oder die Nachahmung realer Personen.</li>
+<li><strong>Videos.</strong> Bevor wir einen erzeugten Film in deinem Studio bereitstellen, prüfen wir stichprobenartig einzelne Bilder auf sexuelle Inhalte. Danach löschen wir die für die Prüfung entnommenen Bilder.</li>
+</ul>
+<p>Die Filter können unangemessene Inhalte übersehen oder harmlose Eingaben und Filme irrtümlich blockieren. Bei Missbrauch können wir den Zugang zu deinem Studio einschränken. Wenn du eine Ablehnung oder Einschränkung für einen Fehler hältst, wende dich an den <a href="#support">Support</a>.</p>
 <h3>Wenn du einen Film erstellst</h3>
 <p>Erst mit deiner Bestätigung erhält Kie.ai über unsere Server zeitlich begrenzte Links zu den ausgewählten Tierfotos und zur Stilvorlage sowie die für die Szene benötigten Angaben zu Tieren, Stimme, Handlung und Dialog. Kie.ai kann die Eingaben zur Generierung an den Anbieter des ausgewählten KI-Modells weitergeben. Wir übernehmen die Ergebnisse in dein Studio. Unser Server kann die Tonspur auf zusätzliche Sprache prüfen. Die Links laufen nach 30 Minuten ab. Diese Frist betrifft den Zugang über die Links. Die Anbieter können eigene Kopien nach ihren jeweiligen Fristen speichern.</p>
 <h3>Ein KI-Video melden</h3>
@@ -69,12 +77,20 @@ header{flex-wrap:wrap;gap:14px}nav{column-gap:18px;row-gap:8px}a:focus-visible{o
 </article>
 <article id="en" lang="en">
 <h2>Privacy at PawScene</h2>
-<time datetime="2026-12-22">Updated December 22, 2026</time>
+<time datetime="2026-12-26">Updated December 26, 2026</time>
 <p>PawScene creates short pet films from photos and text. Only use photos you have permission to use. Avoid including people or private information in images or dialogue.</p>
 <h3>Your studio</h3>
 <p>Google Firebase Authentication creates an anonymous account with a random studio ID for this installation. It connects your profiles, drafts, films, access, jobs and credits. You sign in without a name or email address. Reinstalling can cause you to lose access to your studio and remaining credits. Uninstalling the app leaves cloud data in place.</p>
 <p><strong>Guest access for invited testers.</strong> If you enter a private invitation code, our server checks it and stores a hash of the code and the access status with your studio ID. We record test credits, transactions and daily usage to enforce testing limits. Guest access is tied to this installation, cannot be transferred and can be revoked. Purchases are disabled in guest mode.</p>
 <p>When you choose a photo or take one with the camera, the app processes that image. Saving a profile uploads a processed photo, pet name, traits and voice choice. Cloud Firestore and Cloud Storage for Firebase also hold your texts, roles, dialogue, style, model selection, order status, timestamps, costs, thumbnails, audio and videos. The app’s Firebase Functions, database and media storage are in Frankfurt, Germany. Authentication and other processing may take place outside the EU.</p>
+<h3>Automated content checks</h3>
+<p>To prevent abuse, PawScene runs automated checks on our servers. We do not share data with any additional providers for these checks.</p>
+<ul>
+<li><strong>Photos.</strong> Use a photo that clearly shows a dog, cat, horse or bird. Keep people out of the picture. We check new photos when you save them and check the selected photos again before generating a film. We check the subject and screen for sexual content. The system detects whether people may be present without identifying them.</li>
+<li><strong>Text.</strong> We check the pet’s name and traits when you save a profile. Before generating a film, we check those details again along with the title, stage directions, dialogue and summary. The filters look for potentially harmful content such as sexual material, violence, harassment or impersonation of real people.</li>
+<li><strong>Videos.</strong> Before making a generated film available in your studio, we check a sample of frames for sexual content. We then delete the frames extracted for this check.</li>
+</ul>
+<p>The filters can miss inappropriate content or mistakenly block harmless inputs and films. We may restrict access to your studio in cases of abuse. If you think we blocked content or restricted your access by mistake, contact <a href="#support">support</a>.</p>
 <h3>Creating a film</h3>
 <p>When you confirm generation, our server sends Kie.ai temporary links to the selected photos and style reference along with the pet traits, voice instructions, action and dialogue needed for the scene. Kie.ai may pass inputs to the provider of your chosen AI model to generate your film. We save the result to your studio. Our server may check the audio for extra speech. The links expire after 30 minutes. Providers may retain their own copies for different periods.</p>
 <h3>Reporting an AI video</h3>
